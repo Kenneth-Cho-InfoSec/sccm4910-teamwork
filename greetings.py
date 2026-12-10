@@ -15,4 +15,6 @@ if __name__ == "__main__":
     # --- ADD YOUR GREETING BELOW THIS LINE ---
     print("Hello from tommydavies-byte")  #this is a greeting from me
                                           #this is a test comment
+    # Kenneth Cho greeting (added on the add-Kenneth-Cho-InfoSec-greeting branch)
+    print("Hello from Kenneth-Cho-InfoSec!")
 
